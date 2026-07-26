@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Pagina niet gevonden — Regelkasten.nl</title>
+  <style>body{font-family:Arial,sans-serif;display:grid;min-height:100vh;place-items:center;margin:0;background:#f4f7f8;color:#12202c}.box{max-width:620px;padding:40px;text-align:center;background:#fff;border-radius:18px;box-shadow:0 20px 50px rgba(0,0,0,.08)}a{display:inline-block;margin-top:18px;padding:12px 18px;border-radius:10px;background:#087eaa;color:#fff;text-decoration:none}</style>
+</head>
+<body><main class="box"><h1>Deze pagina bestaat niet</h1><p>Ga terug naar de homepage van Regelkasten.nl.</p><a href="/">Naar de homepage</a></main></body>
+</html>

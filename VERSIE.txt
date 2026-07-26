@@ -1,0 +1,58 @@
+# Regelkasten.nl automatisch publiceren
+
+Dit pakket bevat de actuele demonstratieversie van Regelkasten.nl en een automatische GitHub Pages-publicatie.
+
+## Wat dit oplost
+
+- De website wordt gekoppeld aan `regelkasten.nl`.
+- Iedere wijziging in de GitHub-map wordt automatisch gepubliceerd.
+- Oude versies blijven via GitHub terug te vinden.
+- HTTPS kan gratis worden ingeschakeld.
+- Er is geen FTP-programma of eigen webserver nodig.
+
+## Eenmalige inrichting
+
+### 1. Maak een GitHub-account of gebruik een bestaand account
+
+Maak daarna een nieuwe repository met bijvoorbeeld de naam `regelkasten-nl`.
+Een openbare repository werkt met GitHub Free. De website zelf is immers ook openbaar.
+
+### 2. Upload het volledige pakket
+
+Upload alle bestanden en mappen uit dit ZIP-bestand naar de hoofdmap van de repository.
+Let erop dat ook de map `.github/workflows` wordt meegenomen.
+Gebruik de branchnaam `main`.
+
+### 3. Activeer GitHub Pages
+
+Ga in de repository naar:
+
+`Settings` → `Pages` → `Build and deployment` → `Source: GitHub Actions`
+
+Na een wijziging start automatisch de workflow **Publiceer Regelkasten.nl**.
+
+### 4. Koppel het domein
+
+Voer bij `Custom domain` in:
+
+`regelkasten.nl`
+
+Pas daarna de DNS-instellingen aan volgens `DNS_INSTELLINGEN.txt`.
+Voeg ook `www` toe, zodat zowel `regelkasten.nl` als `www.regelkasten.nl` werken.
+
+### 5. Zet HTTPS aan
+
+Zodra GitHub de DNS-instellingen heeft goedgekeurd, activeer je `Enforce HTTPS`.
+
+## Belangrijk bij de huidige conceptversie
+
+De offertewizard is nog een demonstratie. Ingevulde gegevens en bestanden worden alleen lokaal in de browser verwerkt en worden niet naar Regelkasten.nl verzonden. Dit staat ook in de website vermeld.
+
+De site is voorlopig voorzien van `noindex`. Hij is dus zichtbaar via de URL, maar zoekmachines krijgen het verzoek hem nog niet in Google op te nemen. Verwijder bij de definitieve publicatie:
+
+- de regel `<meta name="robots" content="noindex, nofollow" />` uit `index.html`;
+- `Disallow: /` uit `robots.txt` en vervang dit door `Allow: /`.
+
+## E-mail blijft behouden
+
+Verander alleen de genoemde webrecords. Laat bestaande MX-, SPF-, DKIM- en DMARC-records ongemoeid, zodat adressen zoals `projecten@regelkasten.nl` blijven werken.

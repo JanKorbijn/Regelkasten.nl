@@ -1,0 +1,22 @@
+# Latere websiteversies bijwerken
+
+Na de eenmalige inrichting is het bijwerken eenvoudig.
+
+1. Laat in ChatGPT een nieuwe versie van Regelkasten.nl maken.
+2. Download het nieuwe `index.html`-bestand of websitepakket.
+3. Open de GitHub-repository `regelkasten-nl`.
+4. Kies `Add file` → `Upload files`.
+5. Sleep de nieuwe bestanden naar GitHub en kies `Commit changes`.
+6. GitHub publiceert de nieuwe versie automatisch op `regelkasten.nl`.
+
+## Veilig testen vóór publicatie
+
+Maak voor grotere wijzigingen eerst een aparte branch, bijvoorbeeld `concept-v2`. De hoofdwebsite blijft dan ongewijzigd. Na controle kan de wijziging worden samengevoegd met `main`.
+
+## Terug naar een vorige versie
+
+GitHub bewaart iedere wijziging. Via `Commits` kan een eerdere versie worden bekeken of hersteld.
+
+## Wat nog niet automatisch vanuit ChatGPT kan
+
+ChatGPT kan niet zelfstandig inloggen op jouw GitHub- of domeinaccount. Daarom blijft één handeling nodig: de door ChatGPT gemaakte bestanden uploaden of goedkeuren in GitHub. Vanaf die upload verloopt de publicatie automatisch.
